@@ -1,0 +1,30 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Build and test output
+build/
+dist/
+*.egg-info/
+.coverage
+htmlcov/
+*.log
+
+# Local configuration
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
+
+# Training output
+runs/
+wandb/
+checkpoints/
