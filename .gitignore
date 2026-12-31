@@ -28,3 +28,6 @@ htmlcov/
 runs/
 wandb/
 checkpoints/
+
+# Local Cursor hook state
+.cursor/hooks/state/
